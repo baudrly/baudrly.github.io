@@ -1,0 +1,11 @@
+{
+  "default": "about",
+  "tabs": [
+    { "id": "about", "label": "about", "title": "About", "file": "content/about.md" },
+    { "id": "software", "label": "software", "title": "Software", "file": "content/software.md" },
+    { "id": "publications", "label": "publications", "title": "Publications", "file": "content/publications.md" },
+    { "id": "notes", "label": "notes", "title": "Notes", "file": "content/notes.md", "notes": "content/notes/index.json" },
+    { "id": "agents", "label": "agents", "title": "Agents", "file": "content/agents.md" },
+    { "id": "misc", "label": "misc", "title": "Misc", "file": "content/misc.md" }
+  ]
+}
